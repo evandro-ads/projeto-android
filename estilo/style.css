@@ -33,12 +33,13 @@
 * {
   margin: 0px;
   padding: 0px;
-  overflow-x: hidden; /* Isso impedi de a rolagem para o lados*/
+  
 }
 
 body {
   background-color: var(--cor0);
   font-family: var(--fonte-padrao);
+  overflow-x: hidden; /* Isso impedi de a rolagem para o lados*/
 }
 
 a.externo::after {
